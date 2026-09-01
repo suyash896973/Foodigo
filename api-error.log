@@ -1,0 +1,11 @@
+C:\Users\suyas\OneDrive\Desktop\foodigo\server\node_modules\jsonwebtoken\sign.js:111
+    return failure(new Error('secretOrPrivateKey must have a value'));
+                   ^
+
+Error: secretOrPrivateKey must have a value
+    at module.exports [as sign] (C:\Users\suyas\OneDrive\Desktop\foodigo\server\node_modules\jsonwebtoken\sign.js:111:20)
+    at tokenFor (file:///C:/Users/suyas/OneDrive/Desktop/foodigo/server/src/auth.js:3:37)
+    at file:///C:/Users/suyas/OneDrive/Desktop/foodigo/server/src/index.js:5:482
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.19.0

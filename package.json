@@ -1,10 +1,9 @@
 {
-  "name": "foodigo",
-  "private": true,
-  "scripts": {
-    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "install:all": "npm install --prefix server && npm install --prefix client",
-    "seed": "npm run seed --prefix server"
-  },
-  "devDependencies": { "concurrently": "^9.1.2" }
+  "name": "foodigo-api",
+  "type": "module",
+  "scripts": { "dev": "node --watch src/index.js", "start": "node src/index.js", "seed": "node src/seed.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3", "cors": "^2.8.5", "dotenv": "^16.4.7",
+    "express": "^4.21.2", "express-async-errors": "^3.1.1", "jsonwebtoken": "^9.0.2", "mongoose": "^8.9.5", "mongodb-memory-server": "^10.1.4", "morgan": "^1.10.0"
+  }
 }
